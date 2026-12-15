@@ -22,7 +22,7 @@ description: "Selected education, research, experience, and skills for Savannah 
   <div class="cv-section__heading"><h2>Education</h2></div>
   <div class="cv-section__body">
     <article class="cv-entry">
-      <header><div><h3>Master of Human–Computer Interaction</h3><p>Carleton University</p></div><time>2024</time></header>
+      <header><div><h3>Master of Human–Computer Interaction</h3><p>Carleton University</p></div><time>2026</time></header>
       <p>Thesis: <em>User Trust of Adaptive Self-Aware Interfaces</em>. Proposed the Embodied Adaptive Interface framework. Recipient of 11 graduate scholarships and academic awards.</p>
     </article>
     <article class="cv-entry">
