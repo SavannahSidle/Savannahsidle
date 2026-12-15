@@ -10,6 +10,7 @@
           <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == '/' or page.url == '/index.html' or page.url == '/profile/' %}selected{% endif %}">
             <a href="{{ base_path }}{{ profile_prefix }}/">{{ site.title }}</a>
           </li>
+          {% unless page.url == '/' or page.url == '/index.html' %}
           {% for link in site.data.navigation.main %}
             {% if link.url contains 'http' %}
               {% assign domain = '' %}
@@ -22,6 +23,7 @@
               <a href="{{ domain }}{{ target_url }}">{{ link.title }}</a>
             </li>
           {% endfor %}
+          {% endunless %}
           <li id="theme-toggle" class="masthead__menu-item persist tail">
             <a role="button" aria-labelledby="theme-icon"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="toggle theme"></i></a>
           </li>
