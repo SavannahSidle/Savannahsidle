@@ -14,6 +14,6 @@ sitemap: false
 <title>Toronto Trash Tank</title>
 </head>
 <body>
-<p><a href="https://savannahsidle.github.io/TorontoTrashTank/">Play Toronto Trash Tank</a></p>
+
 </body>
 </html>
