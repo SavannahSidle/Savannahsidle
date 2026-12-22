@@ -1,0 +1,11 @@
+<article class="work-card">
+  <div class="card-art">
+    <img src="{{ item.image | relative_url }}" alt="" width="640" height="360" loading="lazy">
+  </div>
+  <div class="card-body">
+    <p class="eyebrow">{{ item.kind }}</p>
+    <h3><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h3>
+    <p>{{ item.summary }}</p>
+    <span class="card-link" aria-hidden="true">Read case study <span>↗</span></span>
+  </div>
+</article>

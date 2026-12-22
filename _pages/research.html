@@ -1,0 +1,26 @@
+---
+layout: portfolio-shell
+permalink: /research/
+title: "Research"
+description: "Explore Savannah Sidle’s research on adaptive interfaces, privacy, accessibility, and assistive technology."
+---
+<header class="page-heading">
+  <p class="eyebrow">Research</p>
+  <h1>Trust, context, and access</h1>
+  <p class="lede">My research examines how people understand and navigate technology, including adaptive interfaces, privacy cues, and assistive systems.</p>
+</header>
+<section aria-labelledby="topics">
+  <div class="section-heading"><h2 id="topics">Research topics</h2></div>
+  <div class="card-grid">
+    {% for item in site.data.portfolio_work %}{% if item.category == 'research' %}{% include portfolio/card.html %}{% endif %}{% endfor %}
+  </div>
+</section>
+<section class="subsection reading">
+  <h2>Related writing</h2>
+  <h3>Redesigning Educational Systems with Inclusive Learning for ADHD Individuals</h3>
+  <p>Teaching and Learning Services, Carleton University, May 31, 2023.</p>
+  <a class="text-link" href="https://carleton.ca/tls/2023/redesigning-educational-systems-with-inclusive-learning-for-adhd-individuals/">Read the TA Blog article →</a>
+  <h3>Indigenous Pathfinders in AI</h3>
+  <p>My introduction in Mila’s first-cohort announcement describes my interest in cognitive embodiment in AI.</p>
+  <a class="text-link" href="https://mila.quebec/en/news/introducing-the-first-cohort-of-the-indigenous-pathfinders-in-ai-program">Read the cohort announcement →</a>
+</section>
