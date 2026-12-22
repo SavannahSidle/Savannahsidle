@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: portfolio-shell
 title: "Selected Background"
 permalink: /cv/
 author_profile: false
@@ -8,7 +8,8 @@ redirect_from:
 description: "Selected education, research, experience, and skills for Savannah Sidle."
 ---
 
-<header class="cv-header">
+<header class="page-heading"><p class="eyebrow">Professional profile</p><h1>Background</h1></header>
+<header class="cv-header reading">
   <p class="eyebrow">Selected background</p>
   <p class="page-intro">Human–AI Interaction and Human-Computer Interaction, with work spanning adaptive interfaces, trust, accessibility, responsible AI, research, and digital development.</p>
   <div class="cv-contact">
@@ -22,7 +23,7 @@ description: "Selected education, research, experience, and skills for Savannah 
   <div class="cv-section__heading"><h2>Education</h2></div>
   <div class="cv-section__body">
     <article class="cv-entry">
-      <header><div><h3>Master of Human–Computer Interaction</h3><p>Carleton University</p></div><time>2026</time></header>
+      <header><div><h3>Master of Human–Computer Interaction</h3><p>Carleton University</p></div></header>
       <p>Thesis: <em>User Trust of Adaptive Self-Aware Interfaces</em>. Proposed the Embodied Adaptive Interface framework. Recipient of 11 graduate scholarships and academic awards.</p>
     </article>
     <article class="cv-entry">
@@ -82,6 +83,7 @@ description: "Selected education, research, experience, and skills for Savannah 
 
 <div class="cv-request">
   <h2>Full CV</h2>
-  <p>A complete CV is available for relevant professional, research, and collaboration inquiries.</p>
-  <a class="portfolio-button" href="mailto:Sidle@hotmail.ca?subject=Full%20CV%20Request">Request full CV</a>
+  <p>Open an email draft to request a complete CV for a professional, research, or collaboration inquiry.</p>
+  <a class="portfolio-button" href="mailto:Sidle@hotmail.ca?subject=Full%20CV%20Request">Request CV by email</a>
 </div>
+

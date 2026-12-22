@@ -1,0 +1,36 @@
+---
+layout: portfolio-shell
+---
+{% assign item = site.data.portfolio_work | where: 'id', page.case_id | first %}
+<div class="page-heading">
+  <a class="text-link" href="{{ '/projects/' | relative_url }}">← All work</a>
+  <p class="eyebrow">{{ item.kind }}</p>
+  <h1>{{ item.title }}</h1>
+  <p class="lede">{{ item.summary }}</p>
+</div>
+<div class="case-layout">
+  <div>
+    <figure class="case-visual">
+      <img src="{{ item.image | relative_url }}" alt="{{ item.visual | escape }}" width="640" height="360">
+      <figcaption>{{ item.caption | default: "Conceptual illustration of the work" }}</figcaption>
+    </figure>
+    <dl class="case-details">
+      <div><dt>Problem</dt><dd>{{ item.problem }}</dd></div>
+      <div><dt>Audience</dt><dd>{{ item.audience }}</dd></div>
+      <div><dt>My role</dt><dd>{{ item.role }}</dd></div>
+      <div><dt>Methods</dt><dd>{{ item.methods }}</dd></div>
+      <div><dt>Process</dt><dd>{{ item.process }}</dd></div>
+      <div><dt>Outcome</dt><dd>{{ item.outcome }}</dd></div>
+    </dl>
+  </div>
+  <aside class="case-aside">
+    <h2>Supporting material</h2>
+    {% if item.source contains 'http' %}
+      <a href="{{ item.source | escape }}">{{ item.source_label }} ↗</a>
+    {% else %}
+      <a href="{{ item.source | relative_url }}">{{ item.source_label }} →</a>
+    {% endif %}
+    {% if item.category == 'research' %}<a href="{{ '/research/' | relative_url }}">More research →</a>{% endif %}
+    <a href="{{ '/contact/' | relative_url }}">Discuss this work →</a>
+  </aside>
+</div>

@@ -1,0 +1,103 @@
+- id: trust
+  title: "User Trust of Adaptive Self-Aware Interfaces"
+  kind: "Master’s research"
+  category: research
+  featured: true
+  url: /work/adaptive-trust/
+  image: /assets/portfolio/adaptive-trust.svg
+  visual: "Diagram of context, interface adaptation, and user experience."
+  summary: "Mixed-methods research on trust, comfort, and perceived safety when interfaces adapt to changing conditions."
+  problem: "When an interface acts on its own, how do people interpret its behaviour and retain a sense of control?"
+  audience: "People using adaptive interfaces and teams designing those systems."
+  role: "Master’s researcher, Carleton University. Proposed the Embodied Adaptive Interface framework."
+  methods: "Mixed methods, using scenarios involving unfamiliar networks, degraded connectivity, extended absence, and proactive intervention."
+  process: "Examined responses to changing conditions and autonomous actions through the lenses of trust, comfort, safety, and autonomy."
+  outcome: "The thesis proposed the Embodied Adaptive Interface framework. Detailed results and the full thesis can be discussed on request."
+  source: /cv/
+  source_label: "Selected academic background"
+- id: privacy
+  title: "Behavioural Language, Privacy, and Trust"
+  kind: "Usable security research"
+  category: research
+  featured: true
+  url: /work/privacy-language/
+  image: /assets/portfolio/privacy-language.svg
+  visual: "Diagram of chatbot language and the privacy expectations it may shape."
+  summary: "Research into how descriptions of chatbot memory, monitoring, and persistence shape privacy expectations."
+  problem: "How does the language used to describe a chatbot influence what people expect it to remember or monitor?"
+  audience: "Chatbot users and teams writing privacy and system-behaviour explanations."
+  role: "Research contribution focused on human–AI interaction and privacy."
+  methods: "Experimental and interview research, with thematic analysis."
+  process: "Examined descriptions of memory, monitoring, and persistence alongside participants’ privacy expectations and trust cues."
+  outcome: "The work explores the relationship between behavioural language and privacy expectations. Specific findings are available for discussion on request."
+  source: /cv/
+  source_label: "Research background"
+- id: eztv
+  title: "EZ-TV"
+  kind: "Accessibility prototype"
+  category: applied
+  featured: true
+  url: /work/ez-tv/
+  image: /assets/portfolio/ez-tv-resident.webp
+  visual: "Public EZ-TV Resident View showing family photos, a favourite show, and relaxing music."
+  caption: "Public prototype screenshot, Resident View"
+  summary: "An accessible media prototype for people living with dementia, with separate resident and caregiver interfaces."
+  problem: "Complex media menus can make familiar entertainment and family connections difficult to find."
+  audience: "People living with dementia and the caregivers who support them."
+  role: "Concept design and digital prototyping."
+  methods: "Cognitive accessibility, information architecture, and voice interaction design."
+  process: "Organized familiar media, photographs, schedules, and help around a simplified resident interface, with caregiver tools for support."
+  outcome: "A working prototype presents resident and caregiver experiences. No clinical effectiveness claim is made here."
+  source: https://savannahsidle.github.io/EZ-TV/
+  source_label: "Explore the EZ-TV prototype"
+- id: bci
+  title: "Brain–Computer Interface Framework"
+  kind: "Assistive technology research"
+  category: research
+  featured: false
+  url: /work/bci-framework/
+  image: /assets/portfolio/bci-framework.svg
+  visual: "Conceptual diagram connecting biosignals, interface design, and user needs."
+  summary: "A multidisciplinary analysis of biosensors, accessibility, privacy, and user-centred brain–computer interaction."
+  problem: "How can brain–computer interfaces account for usability, accessibility, privacy, and security?"
+  audience: "People using assistive interfaces and teams developing brain–computer systems."
+  role: "Research and framework development."
+  methods: "Multidisciplinary analysis of EEG, fNIRS, usability, accessibility, privacy, and security."
+  process: "Connected biosensor considerations with the needs of people interacting with assistive technology."
+  outcome: "The analysis proposed a five-stage framework for user-centred brain–computer interaction."
+  source: /cv/
+  source_label: "Research background"
+- id: eai
+  title: "Embodied Adaptive Interface Framework"
+  kind: "Research framework"
+  category: research
+  featured: false
+  url: /work/embodied-framework/
+  image: /assets/portfolio/embodied-framework.svg
+  visual: "Conceptual diagram of context, adaptation, and explanation."
+  summary: "A conceptual framework connecting context awareness, adaptive behaviour, and explanation."
+  problem: "How can an adaptive interface respond to context while making its actions understandable?"
+  audience: "HCI researchers and designers of adaptive systems."
+  role: "Proposed the framework as part of the master’s research at Carleton University."
+  methods: "Conceptual synthesis across HCI, embodied cognition, psychology, and adaptive systems."
+  process: "Connected environmental context with interface behaviour and communication of the response."
+  outcome: "A proposed framework for context-sensitive, explainable adaptation."
+  source: /work/adaptive-trust/
+  source_label: "Read the related thesis overview"
+- id: mica
+  title: "MICA Digital"
+  kind: "Studio and web development"
+  category: applied
+  featured: false
+  url: /work/mica-digital/
+  image: /assets/portfolio/mica-digital.svg
+  visual: "Conceptual diagram of content, design, and development for a responsive website."
+  summary: "An Indigenous-owned digital studio bringing UX, accessible design, and web development together for Canadian businesses."
+  problem: "Small businesses need clear websites that help customers understand services and make contact."
+  audience: "Canadian small and specialist businesses and their customers."
+  role: "Studio owner, designer, and developer."
+  methods: "Content planning, information architecture, responsive design, and front-end development."
+  process: "Plan structure and writing alongside interaction and development, then build for use across devices."
+  outcome: "The studio offers websites, redesigns, UX, and custom development. Its site includes examples and interface studies."
+  source: https://micadigital.ca/
+  source_label: "Visit MICA Digital"

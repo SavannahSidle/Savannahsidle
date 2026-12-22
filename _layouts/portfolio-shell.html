@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | escape }} | {% endif %}Savannah Sidle</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | prepend: site.url }}">
+  <link rel="stylesheet" href="{{ '/assets/portfolio/portfolio.css' | relative_url }}">
+  <link rel="icon" href="{{ '/images/favicon.svg' | relative_url }}" type="image/svg+xml">
+  {% if page.url == '/' %}
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Savannah Sidle","url":"https://savannahsidle.com/","jobTitle":"HCI researcher and designer","sameAs":["https://www.linkedin.com/in/SavannahSidle"],"knowsAbout":["Human–computer interaction","Human–AI interaction","Accessibility","Privacy","Usability"]}</script>
+  {% endif %}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="{{ '/' | relative_url }}"><span class="brand-mark" aria-hidden="true">S<span>·</span>S</span><span>Savannah Sidle</span></a>
+      <nav aria-label="Professional navigation" class="site-nav">
+        <a href="{{ '/projects/' | relative_url }}"{% if page.url contains '/projects/' %} aria-current="page"{% endif %}>Work</a>
+        <a href="{{ '/research/' | relative_url }}"{% if page.url contains '/research/' %} aria-current="page"{% endif %}>Research</a>
+        <a href="{{ '/cv/' | relative_url }}"{% if page.url == '/cv/' %} aria-current="page"{% endif %}>Background</a>
+        <a class="nav-contact" href="{{ '/contact/' | relative_url }}"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="site-main">{{ content }}</main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Savannah Sidle <span class="footer-muted">· Ottawa, Canada</span></p>
+      <nav aria-label="More links">
+        <a href="{{ '/meet/' | relative_url }}"{% if page.url == '/meet/' %} aria-current="page"{% endif %}>Meet Savannah</a>
+        <a href="https://micadigital.ca/">MICA Digital</a>
+        <a href="{{ '/contact/' | relative_url }}">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
